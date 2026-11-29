@@ -1,8 +1,6 @@
-# Build outputs. Neither is committed: _site is the generated index, build/ is
-# the rendered static snapshot. Both are reproduced by the workflow.
-_site/
-build/
-
-# Python bytecode from the few remaining helper scripts.
-__pycache__/
-*.pyc
+# Local PHP server state and editor files. The site has no build output.
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
